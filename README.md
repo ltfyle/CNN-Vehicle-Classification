@@ -15,7 +15,7 @@ A six-stage image classification project comparing sequential, ResNet-style and 
 | Off-the-shelf tool | Teachable Machine | 97.9% (test) |
 | Off-the-shelf tool | CNN built by Claude Code | **99.1% (test)** |
 
-![Confusion matrices for the final three models](figures/confusion_matrices.png)
+![Confusion matrices for the final three models](figures/confusion_matrices_1.png)
 
 ## Key findings
 
