@@ -14,6 +14,7 @@ A six-stage image classification project comparing sequential, ResNet-style and 
 | Transfer learning | Xception-41 (ImageNet), last block fine-tuned | **97.4% (test)** |
 | Off-the-shelf tool | Teachable Machine | 97.9% (test) |
 | Off-the-shelf tool | CNN built by Claude Code | **99.1% (test)** |
+
 ![Task 6 val accuracies and log-losses](figures/loss_acc_task6.png)
 ![Confusion matrices for the final three models](figures/confusion_matrices_1.png)
 
