@@ -44,7 +44,7 @@ Training logs in the notebooks have been shortened for readability; the charts a
 
 ## Dataset
 
-5,600 images in 7 classes (Auto Rickshaws, Bikes, Cars, Motorcycles, Planes, Ships, Trains), split 70/15/15 into training, validation and test sets. The dataset is not included in this repository.
+5,600 images in 7 classes (Auto Rickshaws, Bikes, Cars, Motorcycles, Planes, Ships, Trains), split 70/15/15 into training, validation and test sets. The [dataset](https://www.kaggle.com/datasets/mohamedmaher5/vehicle-classification) is not included in this repository.
 
 ## Running the notebooks
 
