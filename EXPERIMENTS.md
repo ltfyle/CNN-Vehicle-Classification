@@ -1,6 +1,6 @@
 # Experiment Data
 
-Full results for every model trained in this project, collected from the experiment logs for each task. Unless noted, metrics are on the **validation set**. Best result in each section is in **bold**. See the [final report](CNN_Classification_Project___Final_Report.pdf) for discussion.
+Full results for every model trained in this project, collected from the [experiment logs](Experiment Data) for each task. Unless noted, metrics are on the **validation set**. Best result in each section is in **bold**. See the [final report](Final_Report.pdf) for discussion.
 
 **Contents:** [Task 1](#task-1-memorization-full-dataset) · [Task 2](#task-2-generalization) · [Task 3](#task-3-data-augmentation) · [Task 4](#task-4-regularization) · [Task 5](#task-5-alternative-architectures-and-transfer-learning) · [Task 6](#task-6-off-the-shelf-tools-test-set)
 
