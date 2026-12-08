@@ -35,7 +35,7 @@ A six-stage image classification project comparing sequential, ResNet-style and 
 | [Task 1](Task_1_notebook.ipynb) | Find the smallest CNN that can memorize the full dataset |
 | [Task 2](Task_2_notebook.ipynb) | Train on a train/validation split and improve generalization |
 | [Task 3](Task_3_notebook.ipynb) | Explore data augmentation |
-| Task 4 | Explore regularization (dropout, BatchNorm, L2) |
+| Task 4 |(Task_4_notebook.ipynb) | Explore regularization (dropout, BatchNorm, L2) |
 | [**Task 5**](Task_5_notebook.ipynb) | **ResNet- and Xception-style architectures, and transfer learning (best model)** |
 | [**Task 6**](Task_6_notebook.ipynb) | **Comparison with Teachable Machine and Claude Code** |
 | [Task 6: Claude Code model](Task_6_Claude_notebook.ipynb) | The CNN built by Claude Code, informed by Tasks 1–5 |
