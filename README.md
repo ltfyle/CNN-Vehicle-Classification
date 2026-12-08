@@ -15,7 +15,9 @@ A six-stage image classification project comparing sequential, ResNet-style and 
 | Off-the-shelf tool | Teachable Machine | 97.9% (test) |
 | Off-the-shelf tool | CNN built by Claude Code | **99.1% (test)** |
 
-![Task 6 val accuracies and log-losses](figures/loss_acc_task6.png)
+### Task 5 Validation and Test Results
+![Task 5 val accuracies and log-losses](figures/loss_acc_task6.png)
+### Comparing Task 5 best model and off the shelf tools- Per Class Recall 
 ![Confusion matrices for the final three models](figures/confusion_matrices_1.png)
 
 ## Key findings
