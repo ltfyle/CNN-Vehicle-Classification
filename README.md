@@ -2,7 +2,7 @@
 
 A six-stage image classification project comparing sequential, ResNet-style and Xception-style CNNs trained from scratch, transfer learning with a pretrained Xception-41 model, and two off-the-shelf tools (Teachable Machine and Claude Code), all on the same dataset of 5,600 vehicle images across 7 classes.
 
-📄 **[Read the full report](report.pdf)**
+📄 **[Read the full report](https://www.overleaf.com/project/6b0f39e9e3d2d1efc3b26110/share#01b874ace6328069e63caa399deb12a40e5e5b38cdffeecf)**
 
 ## Results
 
@@ -48,6 +48,6 @@ Training logs in the notebooks have been shortened for readability; the charts a
 
 ## Running the notebooks
 
-The notebooks were written for Google Colab with a GPU runtime (**Runtime → Change runtime type → GPU**). They load the dataset from Google Drive, so to run them you will need to download the dataset and update the data path in the first cell.
+The notebooks were written for Google Colab with a GPU runtime (**Runtime → Change runtime type → GPU**). They load the dataset from Google Drive, so to run them you will need to download the dataset and update the data path in the 'Mount Drive' sections of the notebooks.
 
-Built with TensorFlow/Keras and KerasHub.
+Built with Keras (tensorflow backend) and KerasHub.
