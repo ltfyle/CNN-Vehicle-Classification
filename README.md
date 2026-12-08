@@ -2,7 +2,7 @@
 
 A six-stage image classification project comparing sequential, ResNet-style and Xception-style CNNs trained from scratch, transfer learning with a pretrained Xception-41 model, and two off-the-shelf tools (Teachable Machine and Claude Code), all on the same dataset of 5,600 vehicle images across 7 classes.
 
-📄 **[Read the full report](https://www.overleaf.com/project/6b0f39e9e3d2d1efc3b26110/share#01b874ace6328069e63caa399deb12a40e5e5b38cdffeecf)**
+📄 **[Read the full report](Final_Report.pdf)**
 
 ## Results
 
